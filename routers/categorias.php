@@ -1,6 +1,9 @@
 
 <?php
 
+require_once __DIR__ . '/../config/seguridad_api.php';
+
+
 require_once __DIR__ . '/../app/Controllers/CategoriaController.php';
 
 header('Content-Type: application/json; charset=utf-8');

@@ -16,3 +16,7 @@ Thumbs.db
 # Archivos de editores
 .vscode/
 .idea/
+node_modules/
+
+# Credenciales y configuracion local
+.env

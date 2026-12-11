@@ -443,7 +443,7 @@
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
                     <div class="lg:col-span-7 bg-white rounded-lg p-8 sm:p-10 shadow-lg border border-gray-100 flex flex-col justify-between">
-                        <form action="#" method="POST" class="space-y-6">
+                        <form id="form-solicitud-publica" class="space-y-6" novalidate>
 
                             <div>
                                 <label for="nombre" class="block text-sm font-semibold text-ice-night mb-2">
@@ -474,11 +474,7 @@
                                         Programa de Interés <span class="text-red-500">*</span>
                                     </label>
                                     <select id="programa_interes" name="programa_interes" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-ice-blue focus:border-transparent text-sm text-ice-night bg-white transition-all">
-                                        <option value="">Selecciona un programa</option>
-                                        <option value="import-export">Curso Profesional en Operaciones de Importación y Exportación</option>
-                                        <option value="aduanas">Diplomado en Gestión Aduanera y Despacho</option>
-                                        <option value="almacenes">Programa Técnico en Gestión de Almacenes y Control de Inventarios</option>
-                                        <option value="supply-chain">Especialización en Supply Chain Management & Operaciones Portuarias</option>
+                                        <option value="">Cargando programas...</option>
                                     </select>
                                 </div>
 
@@ -503,7 +499,8 @@
                             </div>
 
                             <div>
-                                <button type="submit" class="w-full bg-ice-jade hover:bg-ice-jade-hover text-white font-bold py-4 px-8 rounded-full shadow-md transition-all duration-300 text-base flex items-center justify-center gap-2">
+                                <div id="solicitud-feedback" class="hidden rounded-xl px-4 py-3 text-sm" role="status" aria-live="polite"></div>
+                            <button id="btn-enviar-solicitud" type="submit" class="w-full bg-ice-jade hover:bg-ice-jade-hover text-white font-bold py-4 px-8 rounded-full shadow-md transition-all duration-300 text-base flex items-center justify-center gap-2">
                                     Enviar Solicitud
                                 </button>
                             </div>
